@@ -1,0 +1,35 @@
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+dist/
+
+# Angular
+.angular/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+
+# Java/Maven
+target/
+.classpath
+.project
+.settings/
+*.jar
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.properties.local
+
+# Docker
+.dockerignore
